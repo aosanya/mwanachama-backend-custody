@@ -108,7 +108,7 @@ func TestGiveRouteIsAConflictWhileNoSheetIsInForce(t *testing.T) {
 	}
 }
 
-func TestGiveRouteRecordsConsentToAHungarianSheet(t *testing.T) {
+func TestGiveRouteRecordsConsentToASecondLanguageSheet(t *testing.T) {
 	cm, _ := newManager(t, nil)
 	ctx := context.Background()
 	v, err := cm.Consent().CreateVersion(ctx, models.TextVersion{Scope: models.ScopeMechanics, Version: "v1", Language: models.Language("hu")})
